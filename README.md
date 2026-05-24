@@ -2,6 +2,16 @@
 
 A spatial dashboard for staying oriented and cost-aware while running many Claude Code agents at once.
 
+## Screenshots
+
+**Canvas with multiple agents — blocked state shows a loud "Needs Input" banner:**
+
+![Fleet Canvas — agents blocked waiting for input](assets/screenshots/main.png)
+
+**Cost badges and token counts per agent — all done:**
+
+![Fleet Canvas — done agents with cost badges](assets/screenshots/cost.png)
+
 ## The Problem
 
 Running multiple Claude Code agents in parallel unlocks real velocity — but the moment you have 3–6 agents going, two things break down:
@@ -89,9 +99,9 @@ CANVAS_AGENT_CMD="node scripts/fake-claude.mjs --mode=blocked" npm run dev:backe
 - **Multi-machine / hosted** — v1 is local-only
 - **Non-Claude-Code agents** — architecture supports it (just a process + parser), v1 targets `claude`
 
-## Screenshot
+## Screenshots
 
-> _Manual real-claude run documentation pending — to be added by human after setup._
+See the [Screenshots](#screenshots) section near the top of this README.
 
 ## License
 
